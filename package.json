@@ -9,7 +9,7 @@
     "packages/*"
   ],
   "scripts": {
-    "test": "node --test \"packages/*/test/*.test.js\"",
+    "test": "node --test packages/core/test/core.test.js packages/cli/test/cli.test.js packages/registry/test/registry.test.js packages/sidecar/test/sidecar.test.js packages/host-sdk/test/client.test.js",
     "test:core": "node --test packages/core/test/core.test.js",
     "test:cli": "node --test packages/cli/test/cli.test.js",
     "test:registry": "node --test packages/registry/test/registry.test.js",
