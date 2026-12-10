@@ -1,0 +1,26 @@
+{
+  "name": "skillport",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Neutral skill distribution & trusted execution runtime for AI agents.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "test": "node --test \"packages/*/test/*.test.js\"",
+    "test:core": "node --test packages/core/test/core.test.js",
+    "test:cli": "node --test packages/cli/test/cli.test.js",
+    "test:registry": "node --test packages/registry/test/registry.test.js",
+    "test:sidecar": "node --test packages/sidecar/test/sidecar.test.js",
+    "test:host-sdk": "node --test packages/host-sdk/test/client.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xxd-ryh/skillport.git"
+  }
+}

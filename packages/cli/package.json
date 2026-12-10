@@ -1,0 +1,19 @@
+{
+  "name": "@skillport/cli",
+  "version": "0.1.0",
+  "description": "SkillPort CLI: init / validate / audit / pack / publish / install / view / list / rollback.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "bin": {
+    "skillport": "bin/skillport.js"
+  },
+  "main": "src/index.js",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@skillport/core": "0.1.0",
+    "commander": "^12.1.0"
+  }
+}

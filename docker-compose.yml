@@ -1,0 +1,36 @@
+services:
+  registry:
+    image: node:22-alpine
+    working_dir: /app
+    command: node packages/registry/bin/server.js
+    environment:
+      - PORT=7410
+      - SKILLPORT_DATA=/data
+    ports:
+      - "7410:7410"
+    volumes:
+      - .:/app
+      - registry-data:/data
+
+  sidecar:
+    image: node:22-alpine
+    working_dir: /app
+    command: node packages/sidecar/bin/server.js
+    environment:
+      - PORT=7420
+      - SKILLPORT_SIDECAR_HOME=/home
+      - SKILLPORT_REGISTRY_URL=http://registry:7410
+      - SKILLPORT_REGISTRY_TOKEN=${SKILLPORT_REGISTRY_TOKEN:-}
+    ports:
+      - "7420:7420"
+    volumes:
+      - .:/app
+      - sidecar-home:/home
+      # tier-3 disposable-container isolation requires docker access:
+      # - /var/run/docker.sock:/var/run/docker.sock
+    depends_on:
+      - registry
+
+volumes:
+  registry-data:
+  sidecar-home:

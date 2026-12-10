@@ -1,0 +1,9 @@
+node_modules/
+dist/
+data/
+sidecar-home/
+*.log
+.env
+.skillport/
+skills/
+skill.lock.json

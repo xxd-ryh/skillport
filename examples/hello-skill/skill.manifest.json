@@ -1,0 +1,21 @@
+{
+  "manifestVersion": "0.1",
+  "name": "hello-skill",
+  "version": "0.1.0",
+  "description": "Minimal example SkillPort skill: greets a named target.",
+  "author": { "name": "skillport-examples" },
+  "license": "Apache-2.0",
+  "entry": {
+    "runtime": "node",
+    "main": "index.js",
+    "actions": ["hello"]
+  },
+  "permissions": {
+    "filesystem": { "read": ["./"], "write": ["./out"] },
+    "network": { "allow": [] },
+    "credentials": [],
+    "commands": []
+  },
+  "risk": { "selfAssessed": "low" },
+  "dependencies": {}
+}

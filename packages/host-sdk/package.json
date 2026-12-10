@@ -1,0 +1,15 @@
+{
+  "name": "@skillport/host-sdk",
+  "version": "0.1.0",
+  "description": "Host adapter SDK: integrate SkillPort sidecar into any AI agent runtime over HTTP.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "main": "src/client.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "@skillport/sidecar": "0.1.0",
+    "@skillport/core": "0.1.0"
+  }
+}

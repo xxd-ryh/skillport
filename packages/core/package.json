@@ -1,0 +1,14 @@
+{
+  "name": "@skillport/core",
+  "version": "0.1.0",
+  "description": "Core: manifest validation, semver, scanner, pack format, signing for SkillPort.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
